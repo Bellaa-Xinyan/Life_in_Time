@@ -1,0 +1,92 @@
+{
+  "events": [
+    {
+      "year": 1967,
+      "title": "出生于福建小镇",
+      "description": "出生于福建小镇，父母分别为工厂工人和杂货店经营者。",
+      "quote": "我 1967 年出生在福建的一个小镇。父亲在当地工厂上班，母亲经营一家小杂货店。家里有两个孩子，我是哥哥。",
+      "date_text": "1967 年",
+      "source_paragraph_ids": [3, 6]
+    },
+    {
+      "year": 1985,
+      "title": "高中毕业未继续上学",
+      "description": "高中毕业后因个人意愿和经济条件未上大学，开始找工作。",
+      "quote": "1985 年高中毕业以后，我没有继续上大学。",
+      "date_text": "1985 年",
+      "source_paragraph_ids": [8]
+    },
+    {
+      "year": 1986,
+      "title": "进入纺织厂工作",
+      "description": "第一份工作为纺织厂，虽辛苦但学到了合作和理财。",
+      "quote": "1986 年，我进入一家纺织厂工作。",
+      "date_text": "1986 年",
+      "source_paragraph_ids": [10]
+    },
+    {
+      "year": 1991,
+      "title": "结婚",
+      "description": "与妻子正式登记结婚，开始组建家庭。",
+      "quote": "我 1989 年认识了我现在的妻子，1991 年结婚。",
+      "date_text": "1991 年",
+      "source_paragraph_ids": [12]
+    },
+    {
+      "year": 1993,
+      "title": "儿子出生",
+      "description": "儿子出生，开始更认真地考虑家庭经济问题。",
+      "quote": "1993 年儿子出生以后，我开始更加认真地考虑家庭的经济问题。",
+      "date_text": "1993 年",
+      "source_paragraph_ids": [12]
+    },
+    {
+      "year": 1995,
+      "title": "辞去工厂工作开始创业",
+      "description": "辞去工厂工作，与朋友合伙在当地市场附近开办第一家服装店。",
+      "quote": "1995 年，我辞去了工厂的工作，和一个朋友合伙开了一家服装店。",
+      "date_text": "1995 年",
+      "source_paragraph_ids": [14]
+    },
+    {
+      "year": 2004,
+      "title": "开设第二家服装店",
+      "description": "生意好转后，开设第二家店面，第一次觉得真的做成了一件事情。",
+      "quote": "2004 年，我开了第二家店。那是我第一次觉得自己真的做成了一件事情。",
+      "date_text": "2004 年",
+      "source_paragraph_ids": [16]
+    },
+    {
+      "year": 2010,
+      "title": "开始尝试网络销售",
+      "description": "尝试在网上卖衣服，接触到了其他城市的客户。",
+      "quote": "2010 年，我开始尝试在网上卖衣服。",
+      "date_text": "2010 年",
+      "source_paragraph_ids": [18]
+    },
+    {
+      "year": 2016,
+      "title": "决定移居澳大利亚",
+      "description": "与家人商量后，最终决定搬到澳大利亚生活。",
+      "quote": "2016 年决定搬过去。",
+      "date_text": "2016 年",
+      "source_paragraph_ids": [20]
+    },
+    {
+      "year": 2021,
+      "title": "父亲去世",
+      "description": "父亲去世，因无法亲自回国参加葬礼而感到巨大打击。",
+      "quote": "2021 年，我父亲去世了，但我没办法亲自回去参加他的葬礼。",
+      "date_text": "2021 年",
+      "source_paragraph_ids": [26]
+    },
+    {
+      "year": null,
+      "title": "半退休状态与生活",
+      "description": "处于半退休状态，享受更多时间，与家庭朋友联系及旅游。",
+      "quote": "现在算是半退休状态了。儿子已经工作，我和妻子有更多自己的时间。",
+      "date_text": "",
+      "source_paragraph_ids": [28]
+    }
+  ]
+}
