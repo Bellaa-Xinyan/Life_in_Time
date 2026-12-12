@@ -124,7 +124,7 @@ The system can be evaluated through:
 
 These observations can help explore how the system performs as the amount of input material increases.
 
-7. How to Use with Different Interviews
+6. How to Use with Different Interviews
 
 The project can be adapted to different interview transcripts. Each interview has its own corresponding input file, image assets, and output website.
 
@@ -152,7 +152,7 @@ The same principle applies to other interviews. The input transcript, image file
 
 **Note:** The current version requires manually updating the relevant filenames in the Python code before processing a different interview.
 
-6. Future Improvements
+7. Future Improvements
 
 Possible future directions include:
 
@@ -162,7 +162,7 @@ Possible future directions include:
 - Improving chronological organization and source traceability.
 - Developing a more comprehensive digital archive for oral history research.
 
-7. Acknowledgment
+8. Acknowledgment
 
 This project was developed as an exploration of the intersection between anthropology, artificial intelligence, and digital humanities.
 
