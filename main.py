@@ -475,7 +475,7 @@ def generate_html(biography, complete_events):
             html_content += "<p>" + html.escape(paragraph["text"]) + "</p>"
     html_content += "</body>"
     html_content += "</html>"
-    with open("output/biography_3.html", "w", encoding="utf-8") as file:
+    with open("output/biography_1.html", "w", encoding="utf-8") as file:
         file.write(html_content)
 
 
