@@ -88,48 +88,7 @@ This stage is not simply an automatic AI output. It also involves designing the 
 | HTML | Building biography websites |
 | CSS | Website layout and visual design |
 
-5. Project Structure
-
-Life-in-Time/
-│
-├── main.py
-├── README.md
-│
-├── data/
-│   ├── interview_1.txt
-│   ├── interview_2.txt
-│   └── interview_3.txt
-│
-├── images/
-│   └── young_portrait_1.jpg
-│   └── young_portrait_2.jpg
-│   └── young_portrait_3.jpg
-│   └── mid_portrait_1.jpg
-│   └── mid_portrait_2.jpg
-│   └── mid_portrait_3.jpg
-│   └── old_portrait_1.jpg
-│   └── old_portrait_2.jpg
-│   └── old_portrait_3.jpg
-│   └── family.jpg
-│   └── village.jpg
-│ 
-├── output/
-│   ├── biography_1.html
-│   ├── biography_2.html
-│   ├── biography_3.html
-│   ├── narrative_result_1.json
-│   ├── narrative_result_2.json
-│   ├── narrative_result_3.json
-│   └── complete_events_1.json
-│   └── complete_events_2.json
-│   └── complete_events_3.json
-│      
-└── screenshots/
-    ├── website_1.png
-    ├── website_2.png
-    └── website_3.png
-
-6. Testing with Different Interview Materials
+5. Testing with Different Interview Materials
 
 To explore whether the system can be reused with different personal histories, I tested it with multiple interview transcripts.
 
@@ -165,7 +124,7 @@ The system can be evaluated through:
 
 These observations can help explore how the system performs as the amount of input material increases.
 
-7. Future Improvements
+6. Future Improvements
 
 Possible future directions include:
 
@@ -175,7 +134,7 @@ Possible future directions include:
 - Improving chronological organization and source traceability.
 - Developing a more comprehensive digital archive for oral history research.
 
-8. Acknowledgment
+7. Acknowledgment
 
 This project was developed as an exploration of the intersection between anthropology, artificial intelligence, and digital humanities.
 
