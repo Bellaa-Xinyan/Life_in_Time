@@ -124,6 +124,34 @@ The system can be evaluated through:
 
 These observations can help explore how the system performs as the amount of input material increases.
 
+7. How to Use with Different Interviews
+
+The project can be adapted to different interview transcripts. Each interview has its own corresponding input file, image assets, and output website.
+
+To process a different interview, users need to:
+
+1. **Replace the input transcript:** Put the new interview transcript in the `data` folder and update the corresponding `.txt` filename in the Python code.
+2. **Update image filenames:** Place the corresponding portraits and other photographs in the `images` folder, then update their filenames in the relevant image paths in the code.
+3. **Update the output filename:** Change the generated HTML filename to avoid overwriting websites created for other interviews.
+
+### File Naming Examples
+
+| Interview | Input transcript | Image filename suffix | Output website |
+|---|---|---|---|
+| Interview 1 | `interview_1.txt` | `_1` | `biography_1.html` |
+| Interview 2 | `interview_2.txt` | `_2` | `biography_2.html` |
+| Interview 3 | `interview_3.txt` | `_3` | `biography_3.html` |
+
+For example, when processing Interview 2, the corresponding image files include:
+
+- `old_portrait_2.jpg`
+- `young_portrait_2.jpg`
+- `mid_portrait_2.jpg`
+
+The same principle applies to other interviews. The input transcript, image filenames, and output filename should match the intended interview.
+
+**Note:** The current version requires manually updating the relevant filenames in the Python code before processing a different interview.
+
 6. Future Improvements
 
 Possible future directions include:
